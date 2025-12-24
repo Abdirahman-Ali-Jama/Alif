@@ -1,0 +1,259 @@
+* {
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Midig, Bidix iyo Dhexda ayay kala fogaynaysaa */
+    align-items: center;
+    padding: 15px 5%; /* 5% ayaa ku filan si aysan aad isugu dhuuqin dhexda */
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Haddii aad HTML-ka ku dhex wadatid .navdiv, hubi inuu ballaciisu yahay 100% */
+.navdiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%; /* Tani waxay muhiim u tahay kala fogaanshaha */
+}
+
+.logo {
+    font-size: 35px; /* Wax yar ayaan ka dhigay 40px si uu u dheellitirmo */
+    font-weight: 700;
+    color: #0999e0;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px; /* Tani waxay si siman u kala fogaynaysaa Home, Learn, iwm */
+}
+
+li {
+    list-style: none;
+}
+
+li a {
+    color: #333;
+    font-size: 22px; /* 30px aad bay u weynayd, 22px ayaa ka qurux badan */
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+li a:hover {
+    color: #0999e0;
+}
+
+.btns {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn {
+    padding: 10px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 20px; /* Waxaan ka dhigay 20px si uu navigation-ka ula jaanqaado */
+    background: #38bdf8;
+    color: #ffffff; /* Midabka qoraalka cad ka dhig si uu u aqrimmoonaado */
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.5);
+    transition: all 0.3s ease-in-out;
+}
+
+.btn:hover {
+    background: #0f172a;
+    color: #38bdf8;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.8);
+}
+/* Guud ahaan habaynta section-ka */
+#learn {
+    padding: 80px 0;
+    background-color: #fcfcfc;
+    text-align: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.heading {
+    font-size: 40px;
+    margin-bottom: 50px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #333;
+}
+
+/* Halkaan waxaan ku isticmaalnay Grid */
+.row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+/* Habaynta sanduuqa (Card) */
+.learn {
+     font-size: 20px;
+    background: #ffffff;
+    width: 300px;
+    padding: 20px;
+    box-shadow: 0 .5rem 1rem rgb(0,0,0,.1);
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s ease;
+    color: #0999e0;
+    border: 1px solid #000000;
+}
+.learn .heading{
+    background: rgb(189, 132, 61);
+    font-size: 30px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #333;
+}
+
+.learn:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.8);
+    border: 1px solid #0999e0;
+}
+
+/* Habaynta Icons-ka iyo Midabka aad dirtay */
+.learn img {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 20px;
+    object-fit: contain;
+    
+    /* Filter-ka aad dirtay si icon kasta u yeesho hal midab */
+    filter: invert(48%) sepia(85%) saturate(1852%) hue-rotate(174deg) brightness(95%) contrast(96%);
+}
+
+.learn h2 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+    color: #222;
+    
+}
+
+.learn p {
+    font-size: 14px;
+    color: #777;
+    line-height: 1.6;
+}
+
+/* Wixii ka yar Tablet-ka (Responsive) */
+@media (max-width: 768px) {
+    .row {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+}
+/* Footer Section */
+.main-footer {
+    background-color: #0f172a; /* Midab madow oo xarrago leh */
+    color: #ffffff;
+    padding: 60px 0 20px;
+    font-family: 'poppins', sans-serif;
+    margin-top: 50px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0 20px;
+    gap: 30px;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-column h3, .footer-column h4 {
+    color: #0999e0; 
+    margin-bottom: 20px;
+}
+
+.footer-column p {
+    line-height: 1.6;
+    color: #ccc;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #ffffff;
+    padding-left: 5px;
+}
+
+/* Social Media Icons */
+.social-icons {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: white;
+    background: #333;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: #0999e0;
+}
+
+/* Khadka hoose ee xuquuqda */
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #333;
+    margin-top: 40px;
+    padding-top: 20px;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; border-right: none; }
+}
+
+/* Saamaynta Navigation-ka marka la isku soo dhuuqo Moobaylka */
+.navbar.active {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+}

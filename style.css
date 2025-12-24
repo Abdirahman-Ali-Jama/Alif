@@ -1,0 +1,412 @@
+/* Animation-ka qoraalka soo baxaya */
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+}
+/* Codso animation-ka */
+h1 {
+    display: inline-block; /* Waxay muhiim u tahay width-ka */
+    border-right: 3px solid #0999e0; /* Birta bidhbidhaysa */
+    white-space: nowrap;
+    overflow: hidden;
+    animation: typing 3s steps(30) forwards, blink 0.5s step-end infinite alternate;
+}
+* {
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Midig, Bidix iyo Dhexda ayay kala fogaynaysaa */
+    align-items: center;
+    padding: 15px 5%; /* 5% ayaa ku filan si aysan aad isugu dhuuqin dhexda */
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+.navdiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%; 
+}
+
+.logo {
+    font-size: 35px; 
+    font-weight: 700;
+    color: #0999e0;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px; /* Tani waxay si siman u kala fogaynaysaa Home, Learn, iwm */
+}
+
+li {
+    list-style: none;
+}
+
+li a {
+    color: #333;
+    font-size: 22px; /* 30px aad bay u weynayd, 22px ayaa ka qurux badan */
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+li a:hover {
+    color: #0999e0;
+}
+
+.btns {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn {
+    padding: 10px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 20px; /* Waxaan ka dhigay 20px si uu navigation-ka ula jaanqaado */
+    background: #38bdf8;
+    color: #ffffff; /* Midabka qoraalka cad ka dhig si uu u aqrimmoonaado */
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.5);
+    transition: all 0.3s ease-in-out;
+}
+
+.btn:hover {
+    background: #0f172a;
+    color: #38bdf8;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.8);
+}
+.Home.section{
+    display: flex;
+    padding: 50px 100px;
+}
+.Home.section .text{
+    width: 50%;
+    }
+    .Home.section img{
+    width: 45%;
+}
+.Home.section .text h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+.Home.section .text h1 span{
+    color: #0999e0;
+    border-bottom: 2px solid #0999e0;
+}
+.Home.section .text p{
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #555;
+}
+.Home.section .text .btn{
+    font-size: 25px;
+}
+.Aboutsection{
+    display: flex;
+    padding: 50px 100px;
+    align-items: center;
+    justify-content: space-between;
+    background: #f5f5f5;
+}
+.Aboutsection img{
+    width: 40%;
+    }
+.Aboutsection .text img{
+    width: 64px;
+    height: 64px;
+}
+.Aboutsection .text h2{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+.Aboutsection .text p{
+    font-size: 25px;
+    margin-bottom: 30px;
+    color: #555;
+}
+.Aboutsection .text .btn{
+    font-size: 25px;
+}
+
+
+/* Services Section */
+.Services {
+    text-align: center; /* Si h2 iyo p u dhex galaan */
+    padding: 50px 10%;
+}
+
+.Services h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #000000;
+}
+
+.Services p {
+    font-size: 20px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Container-ka dhexda dhigaya boxes-ka */
+.service-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px; /* Masafada u dhexaysa boxes-ka */
+}
+
+/* Mid walba oo ka mid ah 3-da box */
+.service-box {
+    font-size: 20px;
+    background: #ffffff;
+    width: 300px;
+    padding: 20px;
+    box-shadow: 0 .5rem 1rem rgb(0,0,0,.1);
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s ease;
+    color: #0999e0;
+    border: 1px solid #000000;
+}
+
+.service-box:hover {
+    transform: translateY(-10px); /* Markaad dul istaagto wuu kici doonaa */
+}
+
+.service-box img {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 15px;
+}
+
+.service-box h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+}
+
+.service-box p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.5;
+    font-size: 16px;
+}
+/* Achievements Section */
+.achievements {
+    background-color: #0f172a; /* Madow rasmiga ah */
+    padding: 60px 10%;
+    color: #ffffff;
+}
+
+.achievements-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.stat-box {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-width: 200px;
+}
+
+.stat-icon {
+    background: rgba(9, 153, 224, 0.2); /* Buluug khafiif ah */
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #0999e0;
+}
+
+.stat-icon img {
+    width: 40px;
+    height: 40px;
+    /* Waxaan u bedelaynaa icon-ka midabka buluugga ah */
+    filter: invert(48%) sepia(85%) saturate(1852%) hue-rotate(174deg) brightness(95%) contrast(96%);
+}
+
+.stat-text h3 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #0999e0; 
+    margin-bottom: 5px;
+}
+
+.stat-text p {
+    font-size: 16px;
+    color: #cbd5e1;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+/* Contact Section */
+/* Qaybta guud */
+.customersection {
+    padding: 50px 5%;
+    background-color: #f4f7f6;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+.customersection h1 {
+    margin-bottom: 40px;
+    color: #333;
+}
+
+/* Weelka kaararka isku haya */
+.divkauguwayn {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* Si uu mobile-ka ugu jabo */
+}
+
+/* Kaarka qofka */
+.divkauguwayn > div {
+     font-size: 20px;
+    background: #ffffff;
+    width: 300px;
+    padding: 20px;
+    box-shadow: 0 .5rem 1rem rgb(0,0,0,.1);
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s ease;
+    color: #0999e0;
+    border: 1px solid #000000;
+}
+.divkauguwayn > div:hover {
+    transform: translateY(-10px); /* Markaad dul istaagto wuu kici doonaa */
+}
+
+/* Qoraalka ra'yiga */
+.divkauguwayn p {
+    color: #555;
+    line-height: 1.5;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+
+/* Qaybta sawirka iyo magaca (Hoosta) */
+.pictureandtext {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Magaca bidix, sawirka midig */
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+
+.pictureandtext span {
+    font-weight: bold;
+    color: #0999e0;
+}
+
+/* HALKAAN AYAY DHIBTU KA JIRTAY: Cabbirka sawirka */
+.pictureandtext img {
+    width: 50px;  /* Xaddid ballaca */
+    height: 50px; /* Xaddid dhererka */
+    border-radius: 50%; /* Goobo ka dhig */
+    object-fit: cover;
+}
+
+/* Footer Section */
+.main-footer {
+    background-color: #0f172a; /* Midab madow oo xarrago leh */
+    color: #ffffff;
+    padding: 60px 0 20px;
+    font-family: 'poppins', sans-serif;
+    margin-top: 50px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0 20px;
+    gap: 30px;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-column h3, .footer-column h4 {
+    color: #0999e0; 
+    margin-bottom: 20px;
+}
+
+.footer-column p {
+    line-height: 1.6;
+    color: #ccc;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #ffffff;
+    padding-left: 5px;
+}
+
+/* Social Media Icons */
+.social-icons {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: white;
+    background: #333;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: #0999e0;
+}
+
+/* Khadka hoose ee xuquuqda */
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #333;
+    margin-top: 40px;
+    padding-top: 20px;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+
